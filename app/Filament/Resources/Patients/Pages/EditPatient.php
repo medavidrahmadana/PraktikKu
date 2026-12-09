@@ -9,4 +9,9 @@ class EditPatient extends EditRecord
 {
     protected static string $resource = PatientResource::class;
 
+    protected function getRedirectUrl(): string
+    {
+        return PatientResource::getUrl('index');
+    }
+
 }
