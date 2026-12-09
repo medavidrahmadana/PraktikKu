@@ -1,0 +1,17 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+/* Pisahkan sidebar dari area konten utama. */
+.fi-sidebar {
+    background-color: rgb(17 24 39) !important;
+    border-right: 1px solid rgb(55 65 81) !important;
+}
+
+/* Letakkan kontrol pagination di sisi kanan footer tabel. */
+.fi-pagination {
+    width: 100% !important;
+}
+
+.fi-pagination-records-per-page-select-ctn {
+    grid-column-start: 3 !important;
+    justify-self: end !important;
+}
